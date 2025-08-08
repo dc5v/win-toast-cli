@@ -1,0 +1,18 @@
+<img src="docs/assets/icon.png">
+
+종이비행기처럼 가벼운 토스트팝업
+
+이 프로젝트를 빌드하기위해 VS 2019 Community VC 이상이 설치되어있어야합니다
+
+vcpkg install nlohmann-json:x64-windows-static nlohmann-json:x86-windows-static
+
+
+```
+█████████████▀▀▀██
+████████▀▀▀▄▄▀██ █
+████▀▀▄▄███▀▄██ ██
+█▀▄▄████▀▀▄███ ███
+██▄▄▄ ▄ ▀████ ████
+█████ ▄███▄▀ █████
+██████████████████
+       PAPER PLANE 
